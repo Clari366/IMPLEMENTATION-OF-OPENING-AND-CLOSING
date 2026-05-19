@@ -1,7 +1,5 @@
 # IMPLEMENTATION-OF-OPENING-AND-CLOSING
 
-Here's the text for you to copy:
-
 ---
 
 # README: Implementation of Opening and Closing Operations
